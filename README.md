@@ -7,27 +7,27 @@ Automated, multi-source correlated, cryptographically verified anime cross-platf
 
 [![Update & Publish Otaku Mappings DB](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/workflows/update-mappings.yml/badge.svg?branch=main)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/workflows/update-mappings.yml)
 [![Latest Release](https://img.shields.io/github/v/release/RPDevs-Builds/Otaku-Mapping-DB?label=latest%20release&sort=date)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/releases/latest)
-[![Hermetic Unit Tests](https://img.shields.io/badge/Hermetic_Unit_Tests-passed_%286s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043)
-[![Build, Validate & Publish Mapping DB](https://img.shields.io/badge/Build%2C_Validate_%26_Publish_Mapping_DB-passed_%283m_42s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043)
-[![validate_mappings.py](https://img.shields.io/badge/validate__mappings.py-passed-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043)
+[![Hermetic Unit Tests](https://img.shields.io/badge/Hermetic_Unit_Tests-passed_%287s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47211111350)
+[![Build, Validate & Publish Mapping DB](https://img.shields.io/badge/Build%2C_Validate_%26_Publish_Mapping_DB-passed_%2812m_19s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47211111350)
+[![validate_mappings.py](https://img.shields.io/badge/validate__mappings.py-passed-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47211111350)
 [![Dependabot](https://img.shields.io/badge/Dependabot-GitHub%20Actions%20weekly-blue?logo=dependabot)](.github/dependabot.yml)
 
 ---
 
 ## Pipeline Status & Metrics
 
-**CI pipeline: `Update & Publish Otaku Mappings DB`, run [`#47063290043`](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043), release `v2026.12.03` (built `2026-12-03T08:07:52Z`).**
+**CI pipeline: `Update & Publish Otaku Mappings DB`, run [`#47211111350`](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47211111350), release `v2026.12.03` (built `2026-12-03T22:03:36Z`).**
 
 | Job | Result | Duration |
 | :--- | :---: | :---: |
-| Hermetic Unit Tests | ✅ passed | `6s` |
-| Build, Validate & Publish Mapping DB | ✅ passed | `3m 42s` |
+| Hermetic Unit Tests | ✅ passed | `7s` |
+| Build, Validate & Publish Mapping DB | ✅ passed | `12m 19s` |
 | `validate_mappings.py` (integrity, indexes, hygiene, baseline & archives) | ✅ passed | included above |
 
 ### For End Users: what changed in `v2026.12.03` (vs `v2026.12.02`)
 
 - **2 new titles added** (`32,318` → `32,320`).
-- **More complete lookups** (cross-site links, titles, studios, genres): English titles `+7`, TVDB IDs `+6`, studio lists `+3`, AniList IDs `+2`, IMDb IDs `+2`, posters `+2`, scores `+2`, airing statuses `+2`, release years `+2`, genre lists `+2`, start dates `+2`, TMDB IDs `+1`, TVDB season mappings `+1`, TVDB part mappings `+1`, runtimes `+1`, seasons `+1`.
+- **More complete lookups** (cross-site links, titles, studios, genres): English titles `+7`, TVDB IDs `+6`, studio lists `+3`, AniList IDs `+2`, IMDb IDs `+2`, posters `+2`, scores `+2`, airing statuses `+2`, release years `+2`, genre lists `+2`, start dates `+2`, Kitsu IDs `+1`, TMDB IDs `+1`, TVDB season mappings `+1`, TVDB part mappings `+1`, runtimes `+1`, seasons `+1`.
 - **Search and navigation:** title aliases `+15`, prequel/sequel links `+25`, schedule IDs `+4`.
 - Nothing was removed or downgraded versus the previous snapshot.
 
@@ -41,7 +41,7 @@ Automated, multi-source correlated, cryptographically verified anime cross-platf
 | `anidb_titles` | `17,155` | `17,159` | `+4` |
 | `anilist_catalog` | `22,718` | `22,725` | `+7` |
 | `animelists_xml` | `10,792` | `10,792` | `0` |
-| `anizip` | `7,038` | `8,795` | `+1,757` |
+| `anizip` | `7,038` | `14,724` | `+7,686` |
 | `arm` | `37,331` | `37,371` | `+40` |
 | `fribb` | `39,845` | `39,845` | `0` |
 | `kitsu_catalog` | `22,442` | `22,442` | `0` |
@@ -63,7 +63,7 @@ Automated, multi-source correlated, cryptographically verified anime cross-platf
 | `rule_count` (TVDB / cour rules) | `11,743` | `11,743` | `0` |
 | `filler_range_count` (Filler ranges) | `1,327` | `1,327` | `0` |
 
-**Coverage changes:** `title_english` `+7`, `thetvdb_id` `+6`, `studios` `+3`, `anilist_id` `+2`, `anime_media_type` `+2`, `genres` `+2`, `global_media_type` `+2`, `imdb_id` `+2`, `mal_id` `+2`, `mal_picture` `+2`, `mal_title` `+2`, `score` `+2`, `start_date` `+2`, `status` `+2`, `year` `+2`, `anime_season` `+1`, `duration` `+1`, `themoviedb_id` `+1`, `thetvdb_part` `+1`, `thetvdb_season` `+1`.
+**Coverage changes:** `title_english` `+7`, `thetvdb_id` `+6`, `studios` `+3`, `anilist_id` `+2`, `anime_media_type` `+2`, `genres` `+2`, `global_media_type` `+2`, `imdb_id` `+2`, `mal_id` `+2`, `mal_picture` `+2`, `mal_title` `+2`, `score` `+2`, `start_date` `+2`, `status` `+2`, `year` `+2`, `anime_season` `+1`, `duration` `+1`, `kitsu_id` `+1`, `themoviedb_id` `+1`, `thetvdb_part` `+1`, `thetvdb_season` `+1`.
 
 Full per-build numbers are published with every release in `manifest.json` and `correlation_report.json`.
 <!-- PIPELINE-METRICS:END -->
