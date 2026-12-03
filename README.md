@@ -7,21 +7,21 @@ Automated, multi-source correlated, cryptographically verified anime cross-platf
 
 [![Update & Publish Otaku Mappings DB](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/workflows/update-mappings.yml/badge.svg?branch=main)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/workflows/update-mappings.yml)
 [![Latest Release](https://img.shields.io/github/v/release/RPDevs-Builds/Otaku-Mapping-DB?label=latest%20release&sort=date)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/releases/latest)
-[![Hermetic Unit Tests](https://img.shields.io/badge/Hermetic_Unit_Tests-passed_%287s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47060753509)
-[![Build, Validate & Publish Mapping DB](https://img.shields.io/badge/Build%2C_Validate_%26_Publish_Mapping_DB-passed_%283m_2s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47060753509)
-[![validate_mappings.py](https://img.shields.io/badge/validate__mappings.py-passed-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47060753509)
+[![Hermetic Unit Tests](https://img.shields.io/badge/Hermetic_Unit_Tests-passed_%286s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043)
+[![Build, Validate & Publish Mapping DB](https://img.shields.io/badge/Build%2C_Validate_%26_Publish_Mapping_DB-passed_%283m_42s%29-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043)
+[![validate_mappings.py](https://img.shields.io/badge/validate__mappings.py-passed-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043)
 [![Dependabot](https://img.shields.io/badge/Dependabot-GitHub%20Actions%20weekly-blue?logo=dependabot)](.github/dependabot.yml)
 
 ---
 
 ## Pipeline Status & Metrics
 
-**CI pipeline: `Update & Publish Otaku Mappings DB`, run [`#47060753509`](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47060753509), release `v2026.12.03` (built `2026-12-03T07:49:35Z`).**
+**CI pipeline: `Update & Publish Otaku Mappings DB`, run [`#47063290043`](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47063290043), release `v2026.12.03` (built `2026-12-03T08:07:52Z`).**
 
 | Job | Result | Duration |
 | :--- | :---: | :---: |
-| Hermetic Unit Tests | ✅ passed | `7s` |
-| Build, Validate & Publish Mapping DB | ✅ passed | `3m 2s` |
+| Hermetic Unit Tests | ✅ passed | `6s` |
+| Build, Validate & Publish Mapping DB | ✅ passed | `3m 42s` |
 | `validate_mappings.py` (integrity, indexes, hygiene, baseline & archives) | ✅ passed | included above |
 
 ### For End Users: what changed in `v2026.12.03` (vs `v2026.12.02`)
@@ -41,7 +41,7 @@ Automated, multi-source correlated, cryptographically verified anime cross-platf
 | `anidb_titles` | `17,155` | `17,159` | `+4` |
 | `anilist_catalog` | `22,718` | `22,725` | `+7` |
 | `animelists_xml` | `10,792` | `10,792` | `0` |
-| `anizip` | `7,038` | `8,215` | `+1,177` |
+| `anizip` | `7,038` | `8,795` | `+1,757` |
 | `arm` | `37,331` | `37,371` | `+40` |
 | `fribb` | `39,845` | `39,845` | `0` |
 | `kitsu_catalog` | `22,442` | `22,442` | `0` |
