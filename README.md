@@ -2,6 +2,64 @@
 
 Automated, multi-source correlated, cryptographically verified anime cross-platform ID mapping and metadata database suite for **[Otaku-RPDev](https://github.com/RPDevs-Builds/Otaku-RPDev)**.
 
+[![Update & Publish Otaku Mappings DB](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/workflows/update-mappings.yml/badge.svg?branch=main)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/workflows/update-mappings.yml)
+[![Latest Release](https://img.shields.io/github/v/release/RPDevs-Builds/Otaku-Mapping-DB?label=latest%20release&sort=date)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/releases/latest)
+[![Hermetic Unit Tests](https://img.shields.io/badge/Hermetic%20Unit%20Tests-passed%20(5s)-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47044690370)
+[![Build, Validate & Publish](https://img.shields.io/badge/Build%2C%20Validate%20%26%20Publish-passed%20(5m%2010s)-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47044690370)
+[![validate_mappings.py](https://img.shields.io/badge/validate__mappings.py-integrity%20%C2%B7%20indexes%20%C2%B7%20hygiene%20%C2%B7%20baseline%20%C2%B7%20archives-brightgreen)](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47044690370)
+[![Dependabot](https://img.shields.io/badge/Dependabot-GitHub%20Actions%20weekly-blue?logo=dependabot)](.github/dependabot.yml)
+
+> The first two badges are live. The three job/validation badges are static snapshots of run [`#47044690370`](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47044690370) (release `v2026.12.03`), because GitHub only exposes live badges at workflow level.
+
+---
+
+## Pipeline Status & Metrics
+
+**CI Pipeline — `Update & Publish Otaku Mappings DB` (run [`#47044690370`](https://github.com/RPDevs-Builds/Otaku-Mapping-DB/actions/runs/47044690370)) — Confirmed collecting new upstream data and combining it into the database correctly.**
+
+| Job | Result | Duration |
+| :--- | :---: | :---: |
+| Hermetic Unit Tests | ✅ passed | `5s` |
+| Build, Validate & Publish Mapping DB | ✅ passed | `5m 10s` |
+| `validate_mappings.py` (integrity, indexes, hygiene, baseline & archives) | ✅ passed | included above |
+
+### For End Users — What changed in `v2026.12.03`
+
+- **Database refreshed** with `2` newly added anime titles (`32,318 → 32,320` rows).
+- **More complete lookups** for existing shows, so more titles get working cross-site links, English titles, studios, and genres:
+  - English titles `+7`, TVDB IDs `+6`, studios `+3`
+  - AniList IDs `+2`, IMDb IDs `+2`, scores `+2`, genres `+2`
+  - TMDB IDs `+1`, TVDB season `+1`, TVDB part `+1`
+- **Better search and franchise navigation**: `+15` title aliases and `+25` prequel/sequel links.
+- **Updated episode schedule coverage**: `+4` schedule IDs.
+- Nothing was removed or downgraded; the build's baseline check only accepts a release that holds or improves on the previous one.
+
+### For Curious Developers — Pipeline metrics (`v2026.12.02 → v2026.12.03`)
+
+**Upstream collection (per-service Tier 1 databases):**
+
+| Service DB | Previous | Current | Delta |
+| :--- | ---: | ---: | ---: |
+| `anizip` (live-harvested records) | `7,038` | `7,628` | `+590` |
+| `wikidata` | `38,648` | `38,775` | `+127` |
+| `arm` | `37,331` | `37,371` | `+40` |
+| `mal_catalog` | `11,157` | `11,165` | `+8` |
+| `anilist_catalog` | `22,718` | `22,725` | `+7` |
+| `anidb_titles` | `17,155` | `17,159` | `+4` |
+
+**Combined output (`anime_mappings.db` + `anime_metadata.db`):**
+
+| Metric | Previous | Current | Delta |
+| :--- | ---: | ---: | ---: |
+| `total_rows` | `32,318` | `32,320` | `+2` (new MAL titles) |
+| `alias_count` | `60,711` | `60,726` | `+15` |
+| `franchise_link_count` | `24,808` | `24,833` | `+25` |
+| `schedule_id_count` | `27,182` | `27,186` | `+4` |
+
+**Coverage gains:** `thetvdb_id` `+6`, `title_english` `+7`, `studios` `+3`, `anilist_id` `+2`, `imdb_id` `+2`, `score` `+2`, `genres` `+2`, `themoviedb_id` `+1`, `thetvdb_season` `+1`, `thetvdb_part` `+1`.
+
+Full per-build numbers are published with every release in `manifest.json` and `correlation_report.json`.
+
 ---
 
 ## 1. Architectural Overview & Design Principles
